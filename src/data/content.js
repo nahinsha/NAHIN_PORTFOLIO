@@ -42,17 +42,19 @@ export const aboutFacts = [
 export const skillGroups = [
   { title: "Programming Languages", skills: ["Python", "JavaScript", "SQL"] },
   { title: "Frontend", skills: ["HTML", "CSS", "React.js"] },
-  { title: "Backend", skills: ["Django", "Django REST Framework"] },
+  { title: "Backend", skills: ["Django", "Django REST Framework (DRF)"] },
   { title: "Databases", skills: ["MySQL", "PostgreSQL"] },
-  { title: "Tools", skills: ["Git", "GitHub", "VS Code"] },
+  { title: "Tools", skills: ["Git", "GitHub", "Postman", "VS Code"] },
   {
     title: "Core Concepts",
     skills: [
-      "Object-Oriented Programming (OOP)",
-      "Data Structures & Algorithms (DSA)",
+      "OOP",
+      "DSA",
       "REST API Design",
       "JWT Authentication",
-      "CRUD Operations",
+      "Role-Based Access Control",
+      "Database Design",
+      "API Integration",
     ],
   },
 ];
