@@ -59,6 +59,36 @@ export const skillGroups = [
 
 export const projects = [
   {
+    id: "choloshare",
+    name: "CholoShare",
+    subtitle: "Smart Ride-Pooling Platform",
+    description:
+      "A full-stack ride-pooling platform connecting passengers and drivers for shared journeys, featuring location-based ride requests, route visualization, and role-based workflows.",
+    stack: [
+      "Django REST Framework",
+      "React.js",
+      "PostgreSQL",
+      "JWT",
+      "Docker Compose",
+      "Leaflet",
+      "OpenStreetMap",
+      "Nominatim",
+      "OSRM",
+    ],
+    features: [
+      "Passenger, Driver, and Admin workflows",
+      "Ride request management",
+      "Driver availability management",
+      "Location autocomplete",
+      "Interactive map-based pickup and destination selection",
+      "Route visualization",
+      "Distance and ETA estimation",
+      "JWT authentication and role-based access",
+    ],
+    github: "https://github.com/nahinsha/CholoShare",
+    live: null,
+  },
+  {
     id: "basachai",
     name: "BasaChai",
     subtitle: "Rental House-Hunting Platform",
